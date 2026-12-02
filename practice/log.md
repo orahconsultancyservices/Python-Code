@@ -233,3 +233,6 @@
 - 2026-11-29T17:27:06: practice/2026-11-29/two_sum_1.py
 - 2026-11-29T17:27:06: practice/2026-11-29/fizzbuzz_variant_2.py
 - 2026-11-30T22:01:05: practice/2026-11-30/two_sum_1.py
+- 2026-12-02T06:35:19: practice/2026-12-02/reverse_words_1.py
+- 2026-12-02T06:35:19: practice/2026-12-02/fizzbuzz_variant_2.py
+- 2026-12-02T06:35:19: practice/2026-12-02/reverse_words_3.py
