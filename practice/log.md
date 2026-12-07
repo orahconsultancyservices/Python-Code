@@ -239,3 +239,6 @@
 - 2026-12-03T11:00:09: practice/2026-12-03/prime_sieve_1.py
 - 2026-12-06T17:40:40: practice/2026-12-06/prime_sieve_1.py
 - 2026-12-06T17:40:40: practice/2026-12-06/prime_sieve_2.py
+- 2026-12-07T22:32:30: practice/2026-12-07/two_sum_1.py
+- 2026-12-07T22:32:30: practice/2026-12-07/two_sum_2.py
+- 2026-12-07T22:32:30: practice/2026-12-07/fizzbuzz_variant_3.py
