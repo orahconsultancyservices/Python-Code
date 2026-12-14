@@ -250,3 +250,4 @@
 - 2026-12-12T02:11:57: practice/2026-12-12/prime_sieve_1.py
 - 2026-12-12T02:11:57: practice/2026-12-12/reverse_words_2.py
 - 2026-12-12T02:11:57: practice/2026-12-12/reverse_words_3.py
+- 2026-12-14T00:35:19: practice/2026-12-14/reverse_words_1.py
