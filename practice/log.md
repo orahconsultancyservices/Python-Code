@@ -257,3 +257,5 @@
 - 2026-12-16T04:08:43: practice/2026-12-16/two_sum_1.py
 - 2026-12-16T19:18:23: practice/2026-12-16/reverse_words_1.py
 - 2026-12-16T19:18:23: practice/2026-12-16/fizzbuzz_variant_2.py
+- 2026-12-18T15:37:17: practice/2026-12-18/reverse_words_1.py
+- 2026-12-18T15:37:17: practice/2026-12-18/fizzbuzz_variant_2.py
