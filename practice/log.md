@@ -263,3 +263,6 @@
 - 2026-12-20T15:04:20: practice/2026-12-20/two_sum_2.py
 - 2026-12-21T18:39:53: practice/2026-12-21/reverse_words_1.py
 - 2026-12-21T18:39:53: practice/2026-12-21/two_sum_2.py
+- 2026-12-22T16:30:08: practice/2026-12-22/prime_sieve_1.py
+- 2026-12-22T16:30:08: practice/2026-12-22/prime_sieve_2.py
+- 2026-12-22T16:30:08: practice/2026-12-22/two_sum_3.py
