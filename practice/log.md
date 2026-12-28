@@ -272,3 +272,5 @@
 - 2026-12-27T15:53:58: practice/2026-12-27/reverse_words_1.py
 - 2026-12-27T15:53:58: practice/2026-12-27/fizzbuzz_variant_2.py
 - 2026-12-27T15:53:58: practice/2026-12-27/reverse_words_3.py
+- 2026-12-28T19:48:37: practice/2026-12-28/fizzbuzz_variant_1.py
+- 2026-12-28T19:48:37: practice/2026-12-28/fizzbuzz_variant_2.py
