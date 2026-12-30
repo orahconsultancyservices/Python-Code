@@ -277,3 +277,6 @@
 - 2026-12-29T16:58:03: practice/2026-12-29/fizzbuzz_variant_1.py
 - 2026-12-29T16:58:03: practice/2026-12-29/fizzbuzz_variant_2.py
 - 2026-12-29T16:58:03: practice/2026-12-29/two_sum_3.py
+- 2026-12-30T20:43:54: practice/2026-12-30/prime_sieve_1.py
+- 2026-12-30T20:43:54: practice/2026-12-30/fizzbuzz_variant_2.py
+- 2026-12-30T20:43:54: practice/2026-12-30/reverse_words_3.py
