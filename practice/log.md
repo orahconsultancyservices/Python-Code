@@ -280,3 +280,5 @@
 - 2026-12-30T20:43:54: practice/2026-12-30/prime_sieve_1.py
 - 2026-12-30T20:43:54: practice/2026-12-30/fizzbuzz_variant_2.py
 - 2026-12-30T20:43:54: practice/2026-12-30/reverse_words_3.py
+- 2026-12-31T16:59:15: practice/2026-12-31/fizzbuzz_variant_1.py
+- 2026-12-31T16:59:15: practice/2026-12-31/fizzbuzz_variant_2.py
